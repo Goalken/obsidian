@@ -1,5 +1,5 @@
 {
-  "folder": "daily",
-  "template": "_assets/templates/t_daily",
+  "folder": "01-Daily",
+  "template": "90-Templates/每日笔记",
   "autorun": true
 }
